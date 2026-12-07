@@ -26,7 +26,6 @@
   font-display: swap;
   src: url("fonts/B612Mono-Bold.woff2") format("woff2");
 }
-/* Subpages live one folder down; font paths are rewritten there by a second sheet or relative override. */
 :root {
   color-scheme: dark;
   --bg: #0b100d;
@@ -42,6 +41,13 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+:focus-visible {
+  outline: 2px solid var(--phosphor);
+  outline-offset: 3px;
+}
+:focus:not(:focus-visible) {
+  outline: none;
+}
 body {
   margin: 0;
   background: var(--bg);
@@ -138,33 +144,8 @@ footer .foot-nav a { display: inline-flex; align-items: center; min-height: 44px
   color: var(--phosphor);
   font-weight: 700;
 }
-.lede { margin: 0 0 24px; max-width: 36rem; color: var(--ink); }
-.cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-.store-badge {
-  display: inline-flex;
-  flex-direction: column;
-  justify-content: center;
-  min-height: 56px;
-  padding: 8px 18px;
-  border: 1px solid var(--phosphor);
-  background: #000;
-  color: #fff;
-  text-decoration: none;
-  font: 700 11px/1.2 "B612 Mono", ui-monospace, Menlo, monospace;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  opacity: 0.85;
-  cursor: default;
-}
-.store-badge small {
-  font-size: 15px;
-  letter-spacing: 0.02em;
-  text-transform: none;
-  font-family: "B612", sans-serif;
-  margin-top: 2px;
-}
-.store-badge[href="#"] { pointer-events: none; }
-.cta-note { color: var(--dim); font-size: 14px; max-width: 18rem; margin: 0; }
+.lede { margin: 0 0 16px; max-width: 36rem; color: var(--ink); }
+.cta-note { color: var(--dim); font-size: 15px; max-width: 36rem; margin: 0 0 8px; }
 .hero-figure {
   margin: 0;
   border: 1px solid var(--line);
@@ -202,6 +183,12 @@ footer .foot-nav a { display: inline-flex; align-items: center; min-height: 44px
   padding: 0 0 16px;
   margin: 0;
 }
+.card > img,
+.card figure {
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+  background: #050806;
+}
 .card img {
   display: block;
   width: 100%;
@@ -209,7 +196,13 @@ footer .foot-nav a { display: inline-flex; align-items: center; min-height: 44px
   aspect-ratio: 16 / 10;
   object-fit: cover;
   background: #050806;
-  border-bottom: 1px solid var(--line);
+}
+.card figcaption {
+  padding: 8px 12px;
+  font: 12px/1.4 "B612 Mono", ui-monospace, Menlo, monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dim);
 }
 .card h3 {
   margin: 14px 16px 6px;
