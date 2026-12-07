@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Cabin HUD</title>
+<meta name="description" content="Support and frequently asked questions for Cabin HUD by Viper Tech Labs.">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<main>
+<div class="top">
+  <p class="brand">Viper Tech Labs</p>
+  <nav class="top-nav" aria-label="Site">
+    <a href="../">Home</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="mailto:cabinhud.support@gmail.com">Contact</a>
+  </nav>
+</div>
+<header>
+  <h1>Cabin HUD support</h1>
+</header>
+<p>Cabin HUD is an iPhone app that presents a military and airliner-style flight display from the device’s GPS. It is designed to operate in airplane mode. It is provided for entertainment and information only, and is not for navigation or safety use.</p>
+
+<section class="panel">
+  <h2>Contact</h2>
+  <p>For questions, fault reports or suggestions, please email us. We will respond as soon as we can.</p>
+  <p><a class="mail" href="mailto:cabinhud.support@gmail.com">cabinhud.support@gmail.com</a></p>
+  <p>When reporting a fault, please include your device model, iOS version, the Cabin HUD build number (from TestFlight or Settings), and a brief account of what you were doing when the issue occurred.</p>
+</section>
+
+<section class="panel">
+  <h2>Frequently asked questions</h2>
+
+  <h3>Is Cabin HUD for operational flying or driving?</h3>
+  <p>No. Cabin HUD is provided for entertainment and information only. It must not be used to operate an aircraft, to navigate, or to make any safety decision. GPS may be inaccurate, delayed or unavailable, particularly inside an aircraft. Always follow crew instructions and airline rules on the use of devices.</p>
+
+  <h3>Does it work in airplane mode?</h3>
+  <p>Yes. The head-up display, any map data already on the phone, the logbook and the demo flight use the iPhone’s GPS and sensors and do not require a network connection. In flight, leave the phone in airplane mode unless the crew advise otherwise.</p>
+
+  <h3>Is an internet connection required? What about map and 3D tiles?</h3>
+  <p>Not for the principal display. Optional features — flight lookup, nearby aircraft, live arrival weather, a follow link, and 3D route-pack downloads — require a connection, and run only when you enable them.</p>
+  <p>Download a route pack over Wi-Fi before you fly. The pack stores terrain, imagery and night lights along a corridor wide enough for a GPS gap, together with a sharper area around each airport. In flight the app reads only that pack; it does not fetch tiles from the air. In-flight Wi-Fi is often poor or unavailable, so downloading in advance is important.</p>
+
+  <h3>Can I use an external Bluetooth GPS receiver?</h3>
+  <p>Yes. Cabin HUD works with MFi GPS receivers such as the Dual XGPS150A and the Dual XGPS DashPro. Pair the receiver in iOS Bluetooth settings; it then supplies Apple Location Services, which Cabin HUD reads. Cabin HUD does not connect to the receiver through its own cable or a vendor app. Place the receiver on the window ledge. Keep it charged: the iPhone cannot power every model, and some airlines no longer permit power banks in flight, so seat USB or a full charge beforehand is the practical approach.</p>
+  <p>In SYS you may set <strong>GPS source</strong> to Auto, External or Internal:</p>
+  <ul>
+    <li><strong>Auto</strong> (the default) uses a paired receiver and falls back to the phone about six seconds after the receiver becomes silent, then returns after a few receiver fixes.</li>
+    <li><strong>External</strong> uses the receiver only. If it is silent, the header and chip read EXT GPS LOST (with elapsed seconds, and “phone GPS available” if the phone still has a fix). A phone fix is not presented as GPS GOOD in this mode.</li>
+    <li><strong>Internal</strong> prefers the phone. While a receiver is connected, iOS often supplies apps with receiver fixes only, so Internal will use those and indicate that it is doing so, then switch to the phone as soon as a phone fix is available.</li>
+  </ul>
+  <p>The header, source chip and SYS “GPS SOURCE” row are intended to agree. SIGNAL LOST is shown only when no usable position is available.</p>
+
+  <h3>What happens when GPS is lost in the cabin?</h3>
+  <p>Cabin windows and the fuselage often weaken the GPS signal. After a short silence the app can show an estimated position, labelled EST, carried forward from the last speed and track, with a growing uncertainty ring. Large or ambiguous turns are not applied. EST ends after a long gap, if you are not moving quickly enough, or on the ground. This is a gap filler only. It is not a substitute for a genuine fix and must not be used for navigation.</p>
+  <p>SYS also includes an optional <strong>Shadow gap</strong> log, which is off by default. When enabled, it stores GPS, motion and a dead-reckoning comparison on this phone during a flight. Nothing is transmitted. The file may be exported only if you choose to do so.</p>
+
+  <h3>How can I try the app on the ground?</h3>
+  <p>Tap <strong>Demo flight</strong> on the main screen to run a simulated flight through every phase (Sydney to Melbourne by default). Alternatively, tap Start GPS and walk or drive outdoors. A <strong>Tutorial</strong> button is also available on the main screen.</p>
+
+  <h3>What is Background GPS?</h3>
+  <p>It remains off until you enable it in Settings (SYS). That switch is the only place the app requests Always location access, so that the map and log can continue while the screen is locked. It stops when you park, when you end the flight, or when you turn the switch off. Background GPS does not send your position anywhere. Location access may be changed at any time in iOS Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Cabin HUD.</p>
+
+  <h3>How does flight sharing work?</h3>
+  <p>Sharing remains off until you tap Start sharing. The follow link carries no name. Your position is sent only when you are at an airport or already moving quickly — never from home. Drive mode has its own private areas: nothing is shared within 5 km of this drive’s start, your last three starts, or spots you mark, and sharing waits three minutes after you leave a private zone. You may stop sharing at any time; the link also expires after 24 hours. If Background GPS is on, the app asks once before it will share a live position in the background.</p>
+
+  <h3>What are Nearby aircraft and Live arrival weather?</h3>
+  <p>Both remain off until you enable them in SYS, and both require Connected features and a network connection. Nearby aircraft sends a rounded position to Cabin HUD’s own service so that Spot, AR and the inbound-aircraft picker can show other traffic. Live arrival weather sends the destination airport’s rounded position. Both features are optional. The <a href="../privacy/">privacy policy</a> describes exactly what is sent in the current app.</p>
+
+  <h3>Is there an Apple Watch app?</h3>
+  <p>Not in the current app. A Watch companion has been designed but is not yet available.</p>
+</section>
+
+<nav class="links">
+  <a href="../">Home</a>
+  <a href="../privacy/">Privacy policy</a>
+  <a href="mailto:cabinhud.support@gmail.com">Email support</a>
+</nav>
+
+<footer>
+  <p>Copyright 2026 Viper Tech Labs. Cabin HUD is for entertainment and information only.</p>
+</footer>
+</main>
+</body>
+</html>

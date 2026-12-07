@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="64" viewBox="0 0 200 64" role="img" aria-label="App Store badge placeholder">
+  <rect width="200" height="64" rx="8" fill="#000" stroke="#7cf2a0"/>
+  <text x="100" y="26" text-anchor="middle" fill="#8fa196" font-family="ui-monospace, Menlo, monospace" font-size="9" letter-spacing="1.5">PLACEHOLDER — NOT THE OFFICIAL BADGE</text>
+  <text x="100" y="46" text-anchor="middle" fill="#fff" font-family="ui-sans-serif, sans-serif" font-size="14" font-weight="700">Download on the App Store</text>
+</svg>

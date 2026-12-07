@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Cabin HUD</title>
+<meta name="description" content="Privacy policy for Cabin HUD by Viper Tech Labs. No account, no ads, no tracking. The flight display stays on your iPhone unless you turn on an optional connected feature.">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<main>
+<div class="top">
+  <p class="brand">Viper Tech Labs</p>
+  <nav class="top-nav" aria-label="Site">
+    <a href="../">Home</a>
+    <a href="../support/">Support</a>
+    <a href="mailto:cabinhud.support@gmail.com">Contact</a>
+  </nav>
+</div>
+<header>
+  <h1>Privacy policy</h1>
+</header>
+
+<p>Cabin HUD shows a cockpit-style flight display using your iPhone's location. It is made by Viper Tech Labs. This policy describes what the iOS app actually does.</p>
+<p>Last updated: 6 December 2026.</p>
+
+<section class="panel">
+  <h2>The short version</h2>
+<ul>
+<li><strong>No account.</strong> There is nothing to sign up for or log in to.</li>
+<li><strong>No tracking, ads or analytics.</strong> The app contains no analytics, advertising, crash-reporting or tracking software, and it does not track you across other apps or websites. We do not sell data.</li>
+<li><strong>The flight display stays on your iPhone.</strong> GPS for the display, Background GPS, the logbook, the camera and the motion sensors stay on the phone.</li>
+<li><strong>Your position leaves the phone only if you turn on a feature that needs it:</strong> sharing a flight (follow link), Nearby aircraft, or Live arrival weather. Nearby aircraft and Live arrival weather are off by default and send a position rounded to about 1 km.</li>
+</ul>
+</section>
+
+<section class="panel">
+  <h2>Location</h2>
+<p>Cabin HUD uses your iPhone's location while the app is open to show your position, speed, altitude, flight phase and arrival time. That works in airplane mode. A paired Made-for-iPhone GPS receiver, such as a Dual XGPS DashPro or XGPS150A, is read through iOS Location Services. That position stays on the phone and is not sent. Cabin HUD does not use a receiver maker's SDK and does not send receiver data to the maker or to us.</p>
+<p>Background GPS is off until you turn it on in Settings (SYS). That switch is the only place the app asks for Always access, so the map and logbook keep up while the screen is locked. It shows the iOS background-location indicator and stops when you park, end the flight or turn the switch off. <strong>Background GPS does not send your position anywhere.</strong> The Lock Screen card is drawn on your phone and sends nothing.</p>
+<p>You can change location access at any time in iOS Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Cabin HUD.</p>
+</section>
+
+<section class="panel">
+  <h2>What stays on your iPhone</h2>
+<p>Your flight or drive track, marks, settings, logbook, downloaded route packs and any shadow-gap log you turn on are stored only in the app's own storage on the device. They leave the device only if you export them yourself (for example a GPX or logbook file through the iOS share sheet), and they go only where you send them. Deleting the app deletes this data. Settings &gt; Delete all location history clears it at any time.</p>
+<p>The AR window and boarding-pass scanner use the camera; the attitude display, compass and bump log use the motion sensors. Camera pictures and motion readings stay on your iPhone and are not uploaded. Boarding passes are decoded on the phone.</p>
+<p>The optional Face ID (or passcode) flight-log lock is checked by iOS on the device; we never see your biometrics. It hides the flight log and covers the app-switcher preview. It does not add encryption on top of the phone's own data protection.</p>
+</section>
+
+<section class="panel">
+  <h2>Sharing a flight (follow link)</h2>
+<p>This is the one feature whose job is to send your track off the phone, and only after you start it. A follow link carries <strong>no name</strong> and uses an unguessable id. While a share is running, the app sends position, height, speed, track, route airport codes and an arrival estimate to Cabin HUD's own service, plus a flight number or registration if you entered one (never placed in the link).</p>
+<p>Shared flights are kept by the service for <strong>at most 24 hours</strong> and then deleted automatically. Stop sharing ends it at once; followers then see "stopped" and the rest is deleted within about 15 minutes.</p>
+<p><strong>Home location stays private.</strong> On a flight, a position is sent only at an airport (within about 4 km) or once moving faster than about 50 knots. In Drive mode nothing is shared near the start of the drive, your recent starts or private spots you mark.</p>
+</section>
+
+<section class="panel">
+  <h2>Nearby aircraft and Live arrival weather (opt-in)</h2>
+<p>Both are <strong>off by default</strong> in Settings (SYS) and are not needed for the HUD, flight phases, Taxi, Park or the logbook.</p>
+<ul>
+<li><strong>Nearby aircraft</strong>: your position <strong>rounded to about 1 km</strong> (two decimal degrees) goes to Cabin HUD's service about once a minute while Spot, AR, the 3D views or the inbound-aircraft picker is open, so other aircraft can be listed. The service asks a public community ADS-B aircraft feed for aircraft around that rounded point. The first time you turn on Spot, the app asks you to confirm.</li>
+<li><strong>Live arrival weather</strong>: the destination airport's position, rounded to about 1 km, goes to Cabin HUD's service for current weather (from a public weather service), at most every 15 minutes. While you track an inbound flight, the app also asks that public weather service directly for weather at points along that flight's track and at the airport, rounded the same way. Your own position is not part of those requests.</li>
+</ul>
+</section>
+
+<section class="panel">
+  <h2>Other internet requests</h2>
+<p>A Connected features switch in Settings (Auto, On or Off) controls everything on this list; Off keeps the app on the phone. None of these requests includes your position unless stated.</p>
+<ul>
+<li><strong>Cabin HUD's service</strong> (run by Viper Tech Labs on a cloud hosting provider): follow links, the two opt-in lookups above, live position of a flight you look up by flight number or tail number, aircraft details, and satellite orbit data.</li>
+<li><strong>Public flight-route databases</strong>: the flight number, callsign or tail number you look up, to find the route and aircraft type.</li>
+<li><strong>A public community ADS-B feed</strong> (direct, or through a public relay only if you tick that option): the flight number, callsign or tail number of a flight you track.</li>
+<li><strong>A public weather service</strong>: points along your planned route between the two airports you picked, only when you download a pre-flight weather pack.</li>
+<li><strong>A public online encyclopedia</strong>: places along your planned route, only when you download a route pack.</li>
+<li><strong>A public satellite-orbit service</strong>: satellite orbit data for the sky view. Satellite orbit data is downloaded when Cabin HUD starts, and again only if the saved copy is more than six hours old. Your position is not sent with that download.</li>
+<li><strong>Public satellite-imagery and terrain tile services</strong>: map, terrain and imagery tiles for 3D window views and the map, downloaded when you ask for a 3D pack. The tiles requested cover your planned route area.</li>
+<li><strong>A public airspace dataset</strong>: airspace outlines. Disabled in the current app; if it is turned on later it downloads one fixed national file and sends no position.</li>
+</ul>
+<p>Like any internet request, these services can see your device's IP address. There is no account, and the app adds no advertising or analytics identifier. Cabin HUD's service does not store positions from the opt-in lookups; it keeps short rate-limit counters and caches answers for seconds to minutes so the free data feeds are not overloaded. The hosting provider processes the requests to deliver them.</p>
+<p>Each service, with the licence and credit its data requires, is named in the app under SYS &gt; Credits and licences.</p>
+</section>
+
+<section class="panel">
+  <h2>App Store privacy label</h2>
+<p>Because follow links and the two opt-in lookups can send location, the App Store label declares <strong>Location (Precise and Coarse)</strong> for App Functionality, <strong>not linked to your identity</strong> and <strong>not used for tracking</strong>. Location used only on the device is not collected. The app's PrivacyInfo file says the same.</p>
+</section>
+
+<section class="panel">
+  <h2>Children</h2>
+<p>Cabin HUD is not directed at children. It includes an optional arcade mini-game with cartoon fantasy combat against alien targets, which is reflected in its App Store age rating. We do not knowingly collect personal information from children. Parents can leave Connected features, sharing, Nearby aircraft and Live arrival weather off, and the app stays on the device.</p>
+</section>
+
+<section class="panel">
+  <h2>Disclaimer</h2>
+<p>Cabin HUD is for entertainment and information only. It is not for actual flight navigation, aviation or safety use, and it must not be used to operate an aircraft or to make any safety decision.</p>
+<p>GPS data may be inaccurate, delayed or unavailable, especially inside an aircraft. Altitude, speed, position, flight phase, estimated (EST) gap-filler positions and arrival times shown in the app can be wrong.</p>
+<p>Follow crew instructions and airline rules on device use at all times.</p>
+<p>Cabin HUD is provided as-is, with no warranty. Use it at your own risk.</p>
+</section>
+
+<section class="panel">
+  <h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be posted here with a new date. Questions about privacy: <a href="mailto:cabinhud.support@gmail.com">cabinhud.support@gmail.com</a>. Cabin HUD is made by Viper Tech Labs.</p>
+</section>
+
+<nav class="links">
+  <a href="../">Home</a>
+  <a href="../support/">Support</a>
+  <a href="mailto:cabinhud.support@gmail.com">Email support</a>
+</nav>
+
+<footer>
+  <p>Copyright 2026 Viper Tech Labs. Cabin HUD is for entertainment and information only.</p>
+</footer>
+</main>
+</body>
+</html>

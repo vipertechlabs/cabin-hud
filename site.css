@@ -1,0 +1,234 @@
+@font-face {
+  font-family: "B612";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/B612-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "B612";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/B612-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "B612 Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/B612Mono-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "B612 Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/B612Mono-Bold.woff2") format("woff2");
+}
+/* Subpages live one folder down; font paths are rewritten there by a second sheet or relative override. */
+:root {
+  color-scheme: dark;
+  --bg: #0b100d;
+  --panel: #121a15;
+  --ink: #d9e4dc;
+  --dim: #8fa196;
+  --phosphor: #7cf2a0;
+  --phosphor-deep: #3dff6e;
+  --amber: #f2c46d;
+  --red: #ff5a5a;
+  --line: #24322a;
+  --hero-bg: #070b08;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.55 "B612", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+body.home main { max-width: 1040px; padding-top: 20px; }
+.brand {
+  margin: 0;
+  color: var(--phosphor);
+  font: 600 13px/1.4 "B612 Mono", ui-monospace, Menlo, monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.top-nav { display: flex; gap: 8px 18px; flex-wrap: wrap; }
+.top-nav a {
+  color: var(--phosphor);
+  text-decoration: none;
+  font: 600 13px/1 "B612 Mono", ui-monospace, Menlo, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.top-nav a:hover, a:hover { text-decoration: underline; }
+h1 { margin: 6px 0 20px; font-size: 30px; line-height: 1.2; }
+h2 { margin-top: 32px; font-size: 20px; color: var(--phosphor); }
+h3 { margin: 20px 0 6px; font-size: 17px; color: var(--ink); }
+a { color: var(--phosphor); }
+section.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 4px 20px 12px;
+  margin: 20px 0;
+}
+.mail {
+  display: inline-block;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--phosphor);
+  text-decoration: none;
+  font-weight: 700;
+}
+nav.links { display: flex; gap: 16px; flex-wrap: wrap; margin: 12px 0 0; }
+nav.links a { display: inline-flex; align-items: center; min-height: 44px; }
+footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--dim);
+  font-size: 14px;
+}
+footer .foot-nav { display: flex; gap: 16px; flex-wrap: wrap; margin: 0 0 12px; }
+footer .foot-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.note { color: var(--amber); }
+
+/* ---- Marketing home ---- */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+  background:
+    radial-gradient(1200px 400px at 80% -10%, rgba(61, 255, 110, 0.08), transparent 60%),
+    var(--hero-bg);
+  border: 1px solid var(--line);
+  padding: 36px 28px 32px;
+  margin: 8px 0 36px;
+}
+@media (min-width: 860px) {
+  .hero { grid-template-columns: 1.05fr 0.95fr; padding: 44px 40px; }
+}
+.hero h1 {
+  margin: 8px 0 12px;
+  font-size: clamp(40px, 7vw, 72px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: #f3fbf5;
+}
+.tagline {
+  margin: 0 0 16px;
+  font-size: clamp(20px, 2.6vw, 28px);
+  line-height: 1.25;
+  color: var(--phosphor);
+  font-weight: 700;
+}
+.lede { margin: 0 0 24px; max-width: 36rem; color: var(--ink); }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.store-badge {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 56px;
+  padding: 8px 18px;
+  border: 1px solid var(--phosphor);
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  font: 700 11px/1.2 "B612 Mono", ui-monospace, Menlo, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  cursor: default;
+}
+.store-badge small {
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  font-family: "B612", sans-serif;
+  margin-top: 2px;
+}
+.store-badge[href="#"] { pointer-events: none; }
+.cta-note { color: var(--dim); font-size: 14px; max-width: 18rem; margin: 0; }
+.hero-figure {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: #050806;
+  overflow: hidden;
+}
+.hero-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #050806;
+}
+.hero-figure figcaption {
+  padding: 8px 12px;
+  font: 12px/1.4 "B612 Mono", ui-monospace, Menlo, monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.features h2 { margin: 0 0 16px; }
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+@media (min-width: 700px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 0 0 16px;
+  margin: 0;
+}
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: #050806;
+  border-bottom: 1px solid var(--line);
+}
+.card h3 {
+  margin: 14px 16px 6px;
+  color: var(--phosphor);
+  font-size: 18px;
+}
+.card p { margin: 0 16px; }
+
+.promise {
+  margin: 36px 0;
+  padding: 24px 28px;
+  border: 1px solid var(--phosphor);
+  background: rgba(61, 255, 110, 0.05);
+}
+.promise h2 { margin: 0 0 8px; }
+.promise p { margin: 0; max-width: 46rem; }
+.promise a { font-weight: 700; }
+
+.disclaimer { color: var(--dim); font-size: 14px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

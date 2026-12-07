@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Drive mode feature placeholder">
+  <rect width="800" height="500" fill="#050806"/>
+  <rect x="16" y="16" width="768" height="468" fill="none" stroke="#24322a" stroke-width="2"/>
+  <text x="40" y="48" fill="#7cf2a0" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3">CABIN HUD · PLACEHOLDER ART</text>
+  
+  <g font-family="ui-monospace, Menlo, monospace" fill="#ff5a5a">
+    <text x="400" y="170" text-anchor="middle" font-size="22">GUARDED SWITCH</text>
+    <text x="400" y="240" text-anchor="middle" font-size="48" font-weight="700">DRIVE MODE</text>
+    <text x="400" y="300" text-anchor="middle" font-size="18" fill="#8fa196">PASSENGER · TOWN ETA · RIDE SCORE</text>
+  </g>
+  <g fill="none" stroke="#ff5a5a" stroke-width="3">
+    <rect x="340" y="340" width="120" height="48" rx="4"/>
+    <rect x="348" y="348" width="50" height="32" fill="#ff5a5a" stroke="none"/>
+  </g>
+  <text x="400.0" y="464" text-anchor="middle" fill="#8fa196" font-family="ui-monospace, Menlo, monospace" font-size="14">Replace with images/feature-drive.webp or .png</text>
+</svg>

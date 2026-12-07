@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Cabin HUD hero placeholder">
+  <rect width="1200" height="900" fill="#050806"/>
+  <rect x="16" y="16" width="1168" height="868" fill="none" stroke="#24322a" stroke-width="2"/>
+  <text x="40" y="48" fill="#7cf2a0" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3">CABIN HUD · PLACEHOLDER ART</text>
+  
+  <!-- pitch ladder suggestion -->
+  <g stroke="#3dff6e" stroke-width="2" fill="none" opacity="0.85">
+    <line x1="600" y1="180" x2="600" y2="720"/>
+    <path d="M520 450 L580 450 L600 430 L620 450 L680 450"/>
+    <line x1="480" y1="360" x2="560" y2="360"/>
+    <line x1="640" y1="360" x2="720" y2="360"/>
+    <line x1="500" y1="540" x2="560" y2="540"/>
+    <line x1="640" y1="540" x2="700" y2="540"/>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" fill="#7cf2a0" font-size="28">
+    <text x="80" y="200">SPD</text>
+    <text x="80" y="240" font-size="48" font-weight="700">428</text>
+    <text x="80" y="280" font-size="18" fill="#8fa196">KT</text>
+    <text x="1040" y="200" text-anchor="end">ALT</text>
+    <text x="1040" y="240" text-anchor="end" font-size="48" font-weight="700">37,000</text>
+    <text x="1040" y="280" text-anchor="end" font-size="18" fill="#8fa196">FT</text>
+    <text x="600" y="120" text-anchor="middle" font-size="22">CRUISE · GPS 3D</text>
+    <text x="600" y="800" text-anchor="middle" font-size="22">ETA 14:22 · REM 1:18</text>
+  </g>
+  <text x="600.0" y="864" text-anchor="middle" fill="#8fa196" font-family="ui-monospace, Menlo, monospace" font-size="14">Replace with images/hero-hud.webp or .png when art is ready</text>
+</svg>

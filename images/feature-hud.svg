@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="HUD feature placeholder">
+  <rect width="800" height="500" fill="#050806"/>
+  <rect x="16" y="16" width="768" height="468" fill="none" stroke="#24322a" stroke-width="2"/>
+  <text x="40" y="48" fill="#7cf2a0" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3">CABIN HUD · PLACEHOLDER ART</text>
+  
+  <g stroke="#3dff6e" stroke-width="2" fill="none">
+    <path d="M300 250 L380 250 L400 230 L420 250 L500 250"/>
+    <line x1="400" y1="80" x2="400" y2="420"/>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" fill="#7cf2a0">
+    <text x="80" y="120" font-size="18">SPD</text>
+    <text x="80" y="170" font-size="40" font-weight="700">248</text>
+    <text x="720" y="120" text-anchor="end" font-size="18">ALT</text>
+    <text x="720" y="170" text-anchor="end" font-size="40" font-weight="700">12,400</text>
+    <text x="400" y="60" text-anchor="middle" font-size="18">CLIMB · GPS 3D</text>
+  </g>
+  <text x="400.0" y="464" text-anchor="middle" fill="#8fa196" font-family="ui-monospace, Menlo, monospace" font-size="14">Replace with images/feature-hud.webp or .png</text>
+</svg>
